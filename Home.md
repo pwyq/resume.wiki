@@ -7,3 +7,7 @@ Welcome to the resume wiki!
 ```
 Jan.	Feb.	Mar.	Apr.	May	June	July	Aug.	Sept.	Oct.	Nov.	Dec.
 ```
+
+- no grammar error
+- no punctuation error
+- no typo 
